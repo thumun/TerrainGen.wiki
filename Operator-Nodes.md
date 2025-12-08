@@ -1,3 +1,4 @@
+## About Operator Nodes
 These nodes can be used to apply operations between floats and vec3fs.
 
 ## Math Node 

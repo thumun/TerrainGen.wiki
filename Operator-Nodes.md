@@ -1,4 +1,4 @@
-a
+These nodes can be used to apply operations between floats and vec3fs.
 
 ## Math Node 
 This node can be used to apply one of the following operations (add, subtract, multiply, divide) to two inputs (float or vec3f) and returns a value of the same type.

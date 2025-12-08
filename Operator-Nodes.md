@@ -20,7 +20,7 @@ This node applies a trig function (sine, cosine, or tangent) to an input value a
 <img width="396" height="317" alt="image" src="https://github.com/user-attachments/assets/88ac6617-498f-4596-a8b7-5cd40a1b2fca" />
 
 ## Noise Node
-This node applies a noise function (FBM, Worley) to an input position (vec3f). The octave count is necessary for the FBM noise logic and 
+This node applies a noise function (FBM, Worley) to an input position (vec3f). The octave count and the scale are additional necessary fields for FBM based noise. While the scale is the only additional necessary field for Worley based noise.
 
 <img width="263" height="287" alt="image" src="https://github.com/user-attachments/assets/db099e13-0cb5-42f3-a8c5-616add2593ed" />
 

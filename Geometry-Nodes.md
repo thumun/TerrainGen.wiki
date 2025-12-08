@@ -11,9 +11,14 @@ A user can add primitive geometry with this node (cube, sphere, plane) | A user 
 ## Scatter Node 
 This node can be 
 
+<img width="222" height="216" alt="image" src="https://github.com/user-attachments/assets/1c606157-7de5-4d96-9265-198e419e50b7" />
+
 ## Transform Node 
-This node can be used to apply translation, rotation, and/or scale to the inputted geometry.
+This node can be used to apply translation, rotation, and/or scale to the inputted geometry and returns the geometry with the transformations applied.
+
+<img width="224" height="243" alt="image" src="https://github.com/user-attachments/assets/dc395d2f-59b7-4877-93d2-6d355c518daa" />
 
 ## Instancing (Output) Node 
-This node can be 
+This node triggers the instancing pipeline. The pipeline is only run if both the scatter and geometry inputs are connected to valid nodes. This can be recomputed if these inputs are altered in some regard.
 
+<img width="222" height="141" alt="image" src="https://github.com/user-attachments/assets/01d6bee7-05f2-4bb8-b12e-2594ff8ce300" />

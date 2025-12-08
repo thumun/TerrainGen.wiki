@@ -1,5 +1,9 @@
 ## About Geometry Nodes
 These nodes contain both nodes of type input which add geometry to the scene, operator nodes that can affect said geometry, and an output node that creates/recomputes the instancing pipeline.
 
-## Math Node 
-This node can be used to apply one of the following operations (add, subtract, multiply, divide) to two inputs (float or vec3f) and returns a value of the same type.
+## Input Geometry Nodes
+These nodes all have the same functionally. In that, they load a chosen model based on user input after connected to the **instancing (output)** node.
+
+|<img width="379" height="241" alt="image" src="https://github.com/user-attachments/assets/aa79ad21-5101-40a2-9b4e-874bb0944ef5" /> | <img width="373" height="241" alt="image" src="https://github.com/user-attachments/assets/91e9f8f0-09c5-4d9a-9ab1-5a317ee425d2" /> | <img width="481" height="261" alt="Screenshot 2025-12-01 135707" src="https://github.com/user-attachments/assets/0a9cf638-f27d-43b0-94fb-de3d3d76534d" /> |
+-------------------------- | -------------------------- | -------------------------- |
+A user can add primitive geometry with this node (cube, sphere, plane) | A user can load their personal models with this node (GLTF and OBJs are supported) | A user can choose between our custom built-in geometry (ex. trees, rocks) to add to the terrain rather than upload their own |

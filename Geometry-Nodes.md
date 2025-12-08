@@ -9,7 +9,7 @@ These nodes all have the same functionally. In that, they load a chosen model ba
 A user can add primitive geometry with this node (cube, sphere, plane) | A user can load their personal models with this node (GLTF and OBJs are supported) | A user can choose between our custom built-in geometry (ex. trees, rocks) to add to the terrain rather than upload their own |
 
 ## Scatter Node 
-This node can be 
+This node can be used to create instances of geometry connected to the Instancing node. The mask and threshold values can be used to create instances on points that are within the threshold value.
 
 <img width="222" height="216" alt="image" src="https://github.com/user-attachments/assets/1c606157-7de5-4d96-9265-198e419e50b7" />
 
